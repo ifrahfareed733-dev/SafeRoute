@@ -6,6 +6,9 @@ function SafetyInformation() {
                 Stay informed about safety concerns reported in different areas.
                 Review available information before planning your journey.
             </p>
+            <p className="safety-note">
+                Example safety information for demonstration purposes only.
+            </p>
             <div className="safety-cards">
                 <div className="safety-card">
                     <h3>Poor Lighting</h3>

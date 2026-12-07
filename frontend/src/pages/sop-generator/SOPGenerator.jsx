@@ -5,6 +5,9 @@ function SOPGenerator() {
             <p>
                 Access safety guidance and recommended actions to help you respond to different safety concerns.
             </p>
+            <p className="sop-note">
+                Example safety procedures for demonstration purposes.
+            </p>
             <div className="sop-cards">
             <div className="sop-card">
             <h3>Harassment</h3>
