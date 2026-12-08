@@ -10,18 +10,25 @@ function CommunityReporting() {
     function handleSubmit(event) {
         event.preventDefault()
 
-        if (
-            !location.trim() ||
-            location.trim().length < 3 ||
-            !category ||
-            !description.trim() ||
-            description.trim().length < 10
-        ) {
+        if (!location.trim() || !category || !description.trim()) {
             setMessageType('error')
             setMessage('Please complete all fields before submitting.')
             return
         }
 
+        if (location.trim().length < 3) {
+            setMessageType('error')
+            setMessage('Location must be at least 3 characters.')
+            return
+        }
+
+        if (description.trim().length < 10) {
+            setMessageType('error')
+            setMessage('Description must be at least 10 characters.')
+            return
+        }
+
+        // TODO: connect to backend API
         setMessageType('success')
         setMessage('Your safety report has been submitted successfully.')
 
@@ -88,7 +95,7 @@ function CommunityReporting() {
                 <button type="submit">Submit Report</button>
             </form>
             {message && (
-                <p className={`form-message ${messageType}`}>
+                <p role="alert" className={`form-message ${messageType}`}>
                     {message}
                 </p>
             )}
