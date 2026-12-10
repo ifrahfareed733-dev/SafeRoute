@@ -11,3 +11,7 @@ dist/
 
 # Logs
 *.log
+__pycache__/
+*.pyc
+.env
+backend/reports.json
